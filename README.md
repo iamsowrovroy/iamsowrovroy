@@ -195,9 +195,9 @@ I enjoy exploring how software, innovation, and emerging technologies can create
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=iamsowrovroy&bg_color=061426&color=FFFFFF&line=00D9FF&point=1677FF&area=true&hide_border=true"
+    src="https://raw.githubusercontent.com/iamsowrovroy/iamsowrovroy/output/github-contribution-grid-snake-dark.svg"
     width="100%"
-    alt="GitHub contribution activity graph"
+    alt="GitHub contribution activity"
   />
 </p>
 
